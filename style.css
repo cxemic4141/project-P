@@ -1,0 +1,178 @@
+@font-face {
+    font-family: "Montserrat";
+    src: url(MontserratSemibold-8M8PB.otf);
+}
+
+body{
+    background-image: url("Media/Ze_Reef.jpg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    margin: 0px;
+    font-family: Montserrat, Helvetica;
+    overflow-x: hidden;
+    background-color: rgba(21, 0, 90);
+    text-shadow: 0px 5px 3px rgba(21, 0, 60);
+}
+
+.outlined_img{
+    border: 10px solid;
+    border-color: rgba(21, 0, 90);
+
+}
+
+
+.left_float{
+    float: right;
+
+}
+
+
+
+#Logo{
+    width: 278px;
+    height: 180px;
+    align-self: left;
+    justify-content: center;
+    justify-items: center;
+    align-items: center;
+    float: left;
+}
+
+#TextBox{
+    margin: 100px;
+    margin-bottom: -40px;
+    padding: 30px;
+    justify-items: center;
+    border: 10px solid;
+    border-color: #87d3ff;
+    background-color: rgba(74, 188, 255,.5);
+    color: rgba(255, 255, 255,1);
+    border-radius: 50px;
+    corner-shape: round;
+}
+
+#TextBox h1{
+    font-size: 35px;
+}
+
+#TextBox h5{
+    font-size: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 5px;
+}
+
+
+#TextBox p{
+    font-size: 20px;
+}
+
+#TextBox ol{
+    font-size: 25px;
+}
+
+#TextBox ul{
+    font-size: 25px;
+}
+
+
+#menu a{
+    justify-content: center;
+   color: #87d3ff;
+}
+
+#menu img{
+    width: 300px;
+    height: 300px;
+}
+
+#menu li{
+    text-decoration: none;
+}
+
+#NavigationBar{
+    background-color: rgba(21, 0, 90,.6);
+    overflow: hidden;
+    color: rgba(255, 255, 255,1);
+    justify-content: right;
+
+}
+
+#NavigationButtons{
+    list-style-type: none;
+    display: block;
+    text-align: right;
+}
+
+#NavigationButtons li{
+    font-size: 30px;
+    padding: 15px;
+    display: block;
+    float: left;
+    margin-top: 50px;
+}
+
+#NavigationButtons a{
+    text-decoration: none;
+    color: white;
+
+}
+
+
+
+
+#NavigationButtons li:hover{
+    background-color: rgba(20, 20, 20,1);
+}
+
+
+#banner{
+    width: 100%;
+    height: 400px;
+    align-items: center;
+    object-fit: cover;
+    object-position: center;
+}
+
+
+.BG_turtle{
+
+
+    position: absolute;
+    z-index: -300;
+    animation: 10s left_to_right_move ease-in 0s forwards;
+
+
+}
+
+
+@keyframes left_to_right_move{
+    0%{
+        left: -30%;
+    }
+
+    100%{
+        left: 105%;
+    }
+}
+
+@keyframes right_to_left_move{
+    0%{
+        right: -30%;
+    }
+
+    100%{
+        right: 105%;
+    }
+}
+
+
+@keyframes fade_in_bg{
+    0%{
+        background-color: rgba(21, 0, 90,0);
+    }
+
+    100%{
+        background-color: rgba(21, 0, 90,1);
+    }
+}
